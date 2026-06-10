@@ -1,0 +1,19 @@
+{
+  "name": "product-tester",
+  "version": "0.1.0",
+  "description": "Persona-based product testing against specifications. Three experience levels, Playwright automation, spec compliance reports.",
+  "author": "CoveLab",
+  "license": "MIT",
+  "homepage": "https://github.com/covelab/product-tester",
+  "keywords": ["testing", "personas", "playwright", "spec-validation", "product-testing", "qa"],
+  "skill": "SKILL.md",
+  "commands": [
+    "commands/test.md",
+    "commands/spec-check.md",
+    "commands/phase-test.md"
+  ],
+  "requires": {
+    "claude-code": ">=2.0.0",
+    "playwright-mcp": "optional"
+  }
+}

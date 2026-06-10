@@ -1,0 +1,299 @@
+{
+  "spec_source": "KONZEPT_PLANER_GESAMT.md",
+  "spec_path": "/opt/covelab/product/planer-app/KONZEPT_PLANER_GESAMT.md",
+  "extracted_at": "2026-06-10T05:47:22.667317+00:00",
+  "total_requirements": 16,
+  "priority_summary": {
+    "kern": 6,
+    "wichtig": 6,
+    "soll": 4,
+    "spaeter": 0
+  },
+  "phase_summary": {
+    "I": 8,
+    "II": 5,
+    "III": 3,
+    "IV": 0
+  },
+  "requirements": [
+    {
+      "req_id": "REQ-001",
+      "title": "AI-gestützte Inhaltsverarbeitung",
+      "description": "Emails, Dokumente, Notizen werden automatisch erkannt, gefiltert, dem richtigen Projekt zugeordnet. Claude entscheidet, nicht der Nutzer.",
+      "test_criteria": [
+        "\"AI-gestützte Inhaltsverarbeitung\"-Element ist auf dem Screen sichtbar",
+        "Chat-Icon oder Chat-Panel ist sichtbar",
+        "Texteingabe ist möglich",
+        "Antwort erscheint innerhalb von 10 Sekunden",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-002",
+      "title": "Projekt-Übersicht",
+      "description": "Ein Screen der ALLES zeigt: offene Aufgaben, nächste Termine, Handlungsbedarf. Max 2 Sekunden bis zur Information.",
+      "test_criteria": [
+        "\"Projekt-Übersicht\"-Element ist auf dem Screen sichtbar",
+        "Kalender-View ist erreichbar (Navigation)",
+        "Termine erscheinen in der richtigen Zeitreihe",
+        "ICS-Export-Button ist sichtbar",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-003",
+      "title": "AI-Chat-Fenster",
+      "description": "Freitext-Kommunikation mit dem System. „Was steht diese Woche an?\" „Erstelle Aufgabe: Flug buchen.\" Drag&Drop für Dokumente.",
+      "test_criteria": [
+        "\"AI-Chat-Fenster\"-Element ist auf dem Screen sichtbar",
+        "Chat-Icon oder Chat-Panel ist sichtbar",
+        "Texteingabe ist möglich",
+        "Antwort erscheint innerhalb von 10 Sekunden",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-004",
+      "title": "Task-Management",
+      "description": "Aufgaben anlegen, zuweisen (sich selbst oder Kontakten), priorisieren, mit Deadline versehen. Unter 1 Minute erste Aufgabe.",
+      "test_criteria": [
+        "\"Task-Management\"-Element ist auf dem Screen sichtbar",
+        "\"Aufgabe anlegen\"-Button oder Shortcut ist erreichbar",
+        "Neue Aufgabe erscheint in der Liste nach Anlegen",
+        "Titel, Deadline und Priorität sind editierbar",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-005",
+      "title": "Dokument-Management",
+      "description": "Upload, Verknüpfung zu Projekten/Aufgaben, AI-Analyse (Zusammenfassung, Extraktion). Drag&Drop überall.",
+      "test_criteria": [
+        "\"Dokument-Management\"-Element ist auf dem Screen sichtbar",
+        "Upload-Bereich oder Drag&Drop-Zone ist sichtbar",
+        "Datei kann hochgeladen werden",
+        "Hochgeladenes Dokument erscheint in der Projekt-Ansicht",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-006",
+      "title": "Kontakt-Datenbank",
+      "description": "Kunden, Zulieferer, Partner. Automatisch aus Emails extrahiert. Verknüpft mit Projekten. (CEO: Phase I)",
+      "test_criteria": [
+        "\"Kontakt-Datenbank\"-Element ist auf dem Screen sichtbar",
+        "\"Kontakt anlegen\"-Button ist sichtbar",
+        "Kontakt-Liste zeigt angelegte Einträge",
+        "Kontakt ist mit Projekt verknüpfbar",
+        "Fehlerfall zeigt verständliche Fehlermeldung (kein leerer Screen)"
+      ],
+      "priority": "kern",
+      "phase": "I",
+      "persona_levels": [
+        "rookie",
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-007",
+      "title": "Mail-Pipeline",
+      "description": "IMAP-Scan, 4-Stufen-Verarbeitung (Header → Screening → Download → Extraktion). Konzept eingefroren: product/planer-app/KONZEPT_MAIL_V2.md.",
+      "test_criteria": [
+        "\"Mail-Pipeline\"-Element ist auf dem Screen sichtbar",
+        "Mail-Scan-Button ist sichtbar und klickbar",
+        "Nach Scan erscheint eine Ergebnis-Liste oder Summary",
+        "Ergebnisse sind einem Projekt zugeordnet"
+      ],
+      "priority": "wichtig",
+      "phase": "III",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-008",
+      "title": "Kalender-Integration",
+      "description": "Termine aus Emails automatisch erkennen, in Kalender-View anzeigen, ICS-Export.",
+      "test_criteria": [
+        "\"Kalender-Integration\"-Element ist auf dem Screen sichtbar",
+        "Kalender-View ist erreichbar (Navigation)",
+        "Termine erscheinen in der richtigen Zeitreihe",
+        "ICS-Export-Button ist sichtbar"
+      ],
+      "priority": "wichtig",
+      "phase": "II",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-009",
+      "title": "Multiple Views",
+      "description": "Kanban, Liste, Timeline/Gantt, Kalender. Nutzer wählt je nach Kontext.",
+      "test_criteria": [
+        "\"Multiple Views\"-Element ist auf dem Screen sichtbar",
+        "Verschiedene View-Modi sind über Navigation wählbar",
+        "Daten bleiben beim View-Wechsel konsistent"
+      ],
+      "priority": "wichtig",
+      "phase": "II",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-010",
+      "title": "Gantt-View",
+      "description": "Horizontale Balken pro Aufgabe/Phase, Meilensteine, vereinfachte Abhängigkeiten. (CEO: ja)",
+      "test_criteria": [
+        "\"Gantt-View\"-Element ist auf dem Screen sichtbar",
+        "Gantt-View ist pro Projekt erreichbar",
+        "Aufgaben erscheinen als horizontale Balken",
+        "Meilensteine sind als Markierungen sichtbar"
+      ],
+      "priority": "wichtig",
+      "phase": "II",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-011",
+      "title": "Feedback-System",
+      "description": "Toast nach JEDER Aktion. Progress bei längeren Vorgängen. Ergebnis-Summary nach Scans.",
+      "test_criteria": [
+        "\"Feedback-System\"-Element ist auf dem Screen sichtbar",
+        "Mail-Scan-Button ist sichtbar und klickbar",
+        "Nach Scan erscheint eine Ergebnis-Liste oder Summary",
+        "Ergebnisse sind einem Projekt zugeordnet"
+      ],
+      "priority": "wichtig",
+      "phase": "I",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-012",
+      "title": "Zeiterfassung",
+      "description": "Start/Stopp pro Aufgabe, Tages-/Wochen-Übersicht, Export. (CEO: wird eingefügt)",
+      "test_criteria": [
+        "\"Zeiterfassung\"-Element ist auf dem Screen sichtbar",
+        "Start/Stopp-Timer ist pro Aufgabe sichtbar",
+        "Laufende Zeiterfassung zeigt aktuelle Dauer",
+        "Tages-Übersicht der erfassten Zeit ist abrufbar"
+      ],
+      "priority": "wichtig",
+      "phase": "I",
+      "persona_levels": [
+        "intermediate",
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-013",
+      "title": "Projekt-Templates",
+      "description": "AI-generiert aus Aufnahme-Gespräch. CEO prüft und gibt Templates frei bevor sie als Vorlage verfügbar werden.",
+      "test_criteria": [
+        "\"Projekt-Templates\"-Element ist auf dem Screen sichtbar",
+        "Template-Erstellung via Chat-Eingabe ist möglich",
+        "Generiertes Template zeigt Phasen und Aufgaben",
+        "Template kann als Vorlage gespeichert werden (nach CEO-Freigabe)"
+      ],
+      "priority": "soll",
+      "phase": "II",
+      "persona_levels": [
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-014",
+      "title": "Reporting/Dashboard",
+      "description": "Fortschritt pro Projekt, offene vs. erledigte Aufgaben, nächste Meilensteine, Zeit-Auswertung.",
+      "test_criteria": [
+        "\"Reporting/Dashboard\"-Element ist auf dem Screen sichtbar",
+        "Dashboard zeigt Fortschritt pro Projekt",
+        "Offene vs. erledigte Aufgaben sind visualisiert",
+        "Nächste Meilensteine sind sichtbar"
+      ],
+      "priority": "soll",
+      "phase": "II",
+      "persona_levels": [
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-015",
+      "title": "Export/Teilen",
+      "description": "PDF-Export, Public Read-only Links (kein Account nötig für Empfänger).",
+      "test_criteria": [
+        "\"Export/Teilen\"-Element ist auf dem Screen sichtbar",
+        "Export-Button ist sichtbar",
+        "PDF oder CSV wird generiert und heruntergeladen",
+        "Public-Link wird erzeugt und ist aufrufbar"
+      ],
+      "priority": "soll",
+      "phase": "III",
+      "persona_levels": [
+        "expert"
+      ]
+    },
+    {
+      "req_id": "REQ-016",
+      "title": "Import",
+      "description": "CSV, ICS, vCard, Trello-JSON. Einfacher Umstieg von anderen Tools.",
+      "test_criteria": [
+        "\"Import\"-Element ist auf dem Screen sichtbar",
+        "Import-Bereich ist erreichbar",
+        "CSV/ICS/vCard-Datei kann hochgeladen werden",
+        "Importierte Daten erscheinen korrekt in der Ansicht"
+      ],
+      "priority": "soll",
+      "phase": "III",
+      "persona_levels": [
+        "expert"
+      ]
+    }
+  ]
+}
